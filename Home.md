@@ -18,3 +18,7 @@ NewGundamBreaker/
   Content/
     ... modded files
 ```
+
+## Other Game Files
+
+* [[MissionTable.uasset]]

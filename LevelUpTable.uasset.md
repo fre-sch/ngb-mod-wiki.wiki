@@ -4,7 +4,7 @@ Path `NewGundamBreaker/Content/Data/Game/LevelUpTable.uasset`
 
 
 #### `_requireExp`
-IntProperty, cumulative total EXP required to unlock level. Must be integer multiples of container exp. Setting to `0` won't level up, and not unlock any skills. Setting all levels `_requireExp` to same value will also not level up multiple times, and also not unlock any skills but one.
+IntProperty, cumulative total EXP required to unlock level. Must be integer multiples of container exp. Setting to `0` won't level up, and not unlock any skills. Setting `_requireExp` to same value for all levels will trigger level-up only once, and so unlock only one part skill.
 
 
 #### `_hpCorrect`

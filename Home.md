@@ -21,5 +21,6 @@ NewGundamBreaker/
 
 ## Other Game Files
 
+* [[LevelUpTable.uasset]]
 * [[Mission.uasset]]
 * [[MissionTable.uasset]]

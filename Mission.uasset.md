@@ -1,3 +1,9 @@
+Mission name appears to be special.
+
+Mission entries starting with `Q01`, `Q02`, `Q03` are sub quests that start/occur on `_occurTimer` or by completing a sub quest having `_next` property.
+Start of entry `MAIN` is not directly related to `_occurTimer` or other sub quests `_next`. There are additional dependencies relating to `QXX` sub quests, because removing `QXX` sub quests will result in `MAIN` never starting.
+
+
 #### `_occurTimer`
 FloatProperty
 
@@ -22,16 +28,16 @@ NameProperty
 ArrayProperty
 
 #### `_count`
-IntProperty
+IntProperty, objective completion count, eg `MISSION_OBJECTIVE::THIRDFORCE_ENDLESS` with `_count == 15` means destroy 15 enemies to complete.
 
 #### `_limitTimer`
 FloatProperty
 
 #### `_questPoint`
-IntProperty
+IntProperty, completion reward points
 
 #### `_next`
-NameProperty
+NameProperty, allows chaining sub quests
 
 #### `_spawnPoint`
 ArrayProperty
